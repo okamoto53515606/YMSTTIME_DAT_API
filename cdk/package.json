@@ -2,18 +2,21 @@
   "name": "ymst-cdk",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": "^24.0.0"
+  },
   "scripts": {
     "build": "tsc",
     "cdk": "cdk"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.150.0",
+    "aws-cdk-lib": "^2.277.0",
     "constructs": "^10.3.0",
     "source-map-support": "^0.5.21"
   },
   "devDependencies": {
-    "@types/node": "^20.14.0",
-    "aws-cdk": "^2.150.0",
+    "@types/node": "^24.19.2",
+    "aws-cdk": "^2.1148.1",
     "typescript": "^5.5.4"
   }
 }

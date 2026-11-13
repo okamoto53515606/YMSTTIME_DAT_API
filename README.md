@@ -88,7 +88,7 @@ EC サイトから使うとき：
 
 | 項目 | 内容 |
 |------|------|
-| ランタイム | Node.js 20 + Fastify / Lambda Web Adapter |
+| ランタイム | Node.js 24 + Fastify 5 / Lambda Web Adapter |
 | メモリ | 512 MB |
 | コールドスタート | 約3〜5秒（2回目以降は約1秒） |
 | 認証 | AWS SigV4（PHP SDK が自動署名、コード追加不要） |
@@ -221,7 +221,8 @@ cd YMSTTIME_DAT_API
 
 ### 前提条件
 
-- Node.js 20 以上
+- Node.js 24 系の最新（`.nvmrc` に `24` を記載。`nvm use` で揃います）
+  - 24 系未満はサポート対象外です（Node.js 20 は 2026-04 に EOL）
 - AWS CDK v2（`npm install -g aws-cdk`）
 - Docker（デプロイ時のイメージビルドに使用）
 - AWS CLI（`aws configure` でプロファイル設定済み）
